@@ -1,7 +1,7 @@
 
 Comment ( *** Steam Engine *** )
 	Type					( Steam  )
-	MaxPower				( 92kW )	#(* estimated 125hp *)
+	MaxPower				( 132.3kW )	#(* estimated 180hp *)
 	WheelRadius 				( 0.425m )
 	NumWheels 				( 2 )
 	Sanding 				( 20kmh )
@@ -9,7 +9,7 @@ Comment ( *** Steam Engine *** )
 	IsTenderRequired			( 0 )
 
 Comment ( *** Boiler *** )
-	ORTSSteamBoilerType ( Saturated )
+	ORTSSteamBoilerType (  )
 	BoilerVolume ( 2.55m^3 ) Comment ( estimate )
 	ORTSEvaporationArea ( 59.07m^2 ) Comment ( Firebox 4.35 + Tubes 54.72 )
 	MaxBoilerPressure ( 10.78bar ) Comment ( 11.0kg/cm^2 )

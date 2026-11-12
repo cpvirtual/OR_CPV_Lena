@@ -2,7 +2,7 @@
 	Effects (
 		SteamSpecialEffects (
 			WhistleFX 	( 0 2.982 -0.673	0 1 0		0.025 )
-			SafetyValvesFX	( 0.078 3.0 -0,927	0 1 0		0.2 )
+			SafetyValvesFX	( 0.078 3.0 -0.927	0 1 0		0.2 )
 			SafetyValvesFX 	(-0.078 3.0 -0.927	0 1 0		0.2 )
 			StackFX		( 0 3.338 2.276		0 1 0		0.2 )
 			DrainpipeFX	(-1.15 0.72 -1.05	-0.4 -1 -0.2	0.05 )

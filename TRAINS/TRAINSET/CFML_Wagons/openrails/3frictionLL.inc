@@ -10,6 +10,7 @@ Comment ( ***************** Curve Resistance & SuperElevation *****************)
 	ORTSUnbalancedSuperelevation	( 130mm )
 
 Comment ( ********** Derailment Coefficient **********)
+	ORTSLengthBogieCentre 		( 8.5m )
 	ORTSLengthCarBody		( 12.83m )
 	ORTSLengthCouplerFace		( 13.0m )
 	ORTSNumberAxles			( 4 )
