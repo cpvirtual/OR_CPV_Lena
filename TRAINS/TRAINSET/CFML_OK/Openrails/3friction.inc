@@ -4,7 +4,7 @@ Comment ( ***************** Curve Resistance & SuperElevation *****************)
 	CentreOfGravity			( 0.0m 1.3m 0.0m )
 	ORTSTrackGauge			( 1000mm )
 	ORTSRigidWheelbase		( 1700mm )
-	ORTSUnbalancedSuperelevation	( 180mm )
+	ORTSUnbalancedSuperelevation	( 130mm )
 
 Comment ( ********** Derailment Coefficient **********)
 

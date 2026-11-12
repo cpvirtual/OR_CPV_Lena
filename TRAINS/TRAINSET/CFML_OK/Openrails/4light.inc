@@ -1,6 +1,6 @@
 
 
-	Lights ( 2
+	Lights ( 3
 		Light (
 			Type ( 1  #Front sphere of light )
 			Conditions(
@@ -46,8 +46,7 @@
 			)
 		)
 		Light (
-			comment( Head light main )
-			Type ( 0 )
+			Type ( 0 #Top Front A )
 			Conditions (
 				Headlight ( 3 )
 				Unit ( 2 )
@@ -60,6 +59,7 @@
 					Duration ( 0.4 )
 					LightColour ( aaffff99 )
 					Position ( 0 2.751 3.308 )
+					Azimuth ( 0.0 -5.0 5.0 )
 					Transition ( 0.05 )
 					Radius ( 0.6 )
 				)
@@ -67,6 +67,7 @@
 					Duration ( 0.2 )
 					LightColour ( aaffff99 )
 					Position ( 0 2.751 3.308 )
+					Azimuth ( 0.0 -5.0 5.0 )
 					Transition ( 0.05 )
 					Radius ( 0.5 )
 				)
@@ -74,6 +75,7 @@
 					Duration ( 0.6 )
 					LightColour ( aaffff99 )
 					Position ( 0 2.751 3.308 )
+					Azimuth ( 0.0 -5.0 5.0 )
 					Transition ( 0.04 )
 					Radius ( 0.6 )
 				)
@@ -81,8 +83,53 @@
 					Duration ( 0.1 )
 					LightColour ( aaffff99 )
 					Position ( 0 2.751 3.308 )
+					Azimuth ( 0.0 -5.0 5.0 )
 					Transition ( 0.07 )
 					Radius ( 0.7 )
+				)
+			)
+		)
+		Light	(
+			Type	( 0 #Top Front B )
+			Conditions	(
+				Headlight ( 3 )
+				Unit ( 2 )
+			)
+			FadeIn	( 2.8 )
+			FadeOut	( 2.8 )
+			Cycle	( 0 )
+			States	(	4
+				State	(
+					Duration ( 0.5 )
+					LightColour ( aaffff99 )
+					Position ( 0 2.751 3.308 )
+					Azimuth ( 0.0 -5.0 5.0 )
+					Transition ( 0.05 )
+					Radius ( 0.7 )
+				)
+				State	(
+					Duration ( 0.2 )
+					LightColour ( aaffff99 )
+					Position ( 0 2.751 3.308 )
+					Azimuth ( 0.0 -5.0 5.0 )
+					Transition ( 0.05 )
+					Radius ( 0.6 )
+				)
+				State	(
+					Duration ( 0.3 )
+					LightColour ( aaffff99 )
+					Position ( 0 2.751 3.308 )
+					Azimuth ( 0.0 -5.0 5.0 )
+					Transition ( 0.04 )
+					Radius ( 0.9 )
+				)
+				State	(
+					Duration ( 0.1 )
+					LightColour ( aaffff99 )
+					Position ( 0 2.751 3.308 )
+					Azimuth ( 0.0 -5.0 5.0 )
+					Transition ( 0.07 )
+					Radius ( 0.8 )
 				)
 			)
 		)

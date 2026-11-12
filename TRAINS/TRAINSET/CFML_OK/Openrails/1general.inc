@@ -1,8 +1,8 @@
 
 Comment (****************** General Information *******************)
-	Size  ( 2.527m 3.254m 7.252m )
+	Size  ( 2.55m 3.4m 7.252m )
 	WheelRadius ( 0.425m )
-	InertiaTensor ( Box(2.527m 3.254m 6.852m) )
+	InertiaTensor ( Box(2.55m 3.4m 6.852m) )
 
 Comment( ****************** Coupler Information ******************* )
 	Coupling (
