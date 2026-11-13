@@ -1,0 +1,155 @@
+TSRE GenX Route Health Report
+=============================
+
+Route: Lena2
+Generated: 2026-11-12T17:28:09
+World-file scope: complete route scan
+World files found: 32
+World files loaded: 32
+
+This report is diagnostic only. Creating it does not modify the route.
+Missing entries are those observed while the current route session loaded.
+
+World files not loaded (0)
+--------------------------
+(none recorded)
+
+Missing textures (0)
+--------------------
+(none recorded)
+
+Missing shapes (0)
+------------------
+(none recorded)
+
+Duplicate world/sound UIDs (0)
+------------------------------
+(none recorded)
+
+Track definition problems (0)
+-----------------------------
+(none recorded)
+
+Used scenery/object files (61)
+------------------------------
+alavanca1.s
+alavanca2.s
+alfarrobeira.s
+alfarrobeira2.s
+armazconc.s
+armazemvr4.s
+arvore1.s
+camiao1a.s
+camiao1b.s
+carrossa.s
+casam2.s
+casam4.s
+casam5.s
+casam6.s
+casamg3.s
+casasmartin1.s
+cfml_40kmh.s
+cfml_buffer.s
+estmartinganca.s
+estmartinlena.s
+eucalipto.s
+eucalipto2.s
+eucalipto3.s
+fabricaestrela.s
+garrafas2.s
+guindaste.s
+latoaria.s
+loureiro2.s
+murocp30m.s
+nora_eng.s
+oldcar2.s
+oldcar6.s
+oldcar7.s
+ovelhas.s
+person03.s
+person04.s
+person05.s
+person06.s
+person07.s
+person11.s
+person12.s
+person13.s
+person15.s
+person17.s
+person18.s
+person20.s
+person22.s
+person24.s
+person25.s
+pipas.s
+pomar2.s
+ponte_marting.s
+postem.s
+tanque.s
+taxi.s
+veespil1.s
+veespil2.s
+woodboxs1.s
+woodboxs2.s
+woodboxs3.s
+woodboxs4.s
+
+Used track shape files (45)
+---------------------------
+a1t100mstrt.s
+a1t10mstrt.s
+a1t1mstrt.s
+a1t20mstrt.s
+a1t30mstrt.s
+a1t50mstrt.s
+a1tendpnt10dlft.s
+a1tendpnt10drgt.s
+a1tscissorpnt10dlftmnl.s
+a1tscissorpnt10drgtmnl.s
+dirtroad2l22deg.s
+dirtroad2l45deg.s
+dirtroad2lstrt100m.s
+dirtroad2lstrt10m.s
+dirtroad2lstrt50m.s
+jp2rd1000r10d.s
+jp2rd100mstrt.s
+jp2rd10mstrt.s
+jp2rd250r10d.s
+jp2rd250r5d.s
+jp2rd2l45deg.s
+jp2rd500r10d.s
+jp2rd500r5d.s
+jp2rd50mstrt.s
+vm1t1000r10d.s
+vm1t1000r5d.s
+vm1t100mstrt.s
+vm1t10mstrt.s
+vm1t120r1d.s
+vm1t150r10d.s
+vm1t18_9mstrt.s
+vm1t1_64mstrt.s
+vm1t200r10d.s
+vm1t20mstrt.s
+vm1t250r5d.s
+vm1t30_6mstrt.s
+vm1t36r10d.s
+vm1t500r10d.s
+vm1t50mstrt.s
+vm1t54r10d.s
+vm1t72r10d.s
+vm1t72r1d.s
+vm1tpnt150rgt.s
+vm1tpnt250lft.s
+vm1tpnt90lft.s
+
+StaticFlags and object types (8)
+--------------------------------
+0x0 | 00000000 | static
+0x10000 | 00010000 | static
+0x100000 | 00100000 | forest
+0x100000 | 00100000 | transfer
+0x2000 | 00002000 | static
+0x200100 | 00200100 | trackobj
+0x200180 | 00200180 | trackobj
+0x40000 | 00040000 | static
+
