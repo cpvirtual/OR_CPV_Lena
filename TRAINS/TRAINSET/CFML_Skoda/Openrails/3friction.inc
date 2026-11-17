@@ -1,5 +1,5 @@
 
-	Mass ( 84t )
+	Mass ( 84t ) Comment (* tara 64t; s/ agua e s carvao 69t*)
 Comment ( ***************** Curve Resistance & SuperElevation *****************)
 	CentreOfGravity			( 0.0m 1.3m 0.0m )
 	ORTSTrackGauge			( 1000mm )
@@ -10,8 +10,8 @@ Comment ( ********** Derailment Coefficient **********)
 
 	ORTSLengthCarBody		( 12.2m )
 	ORTSLengthCouplerFace		( 13m )
-	ORTSNumberAxles			( 2 )
-	ORTSNumberBogies		( 1 )
+	ORTSNumberAxles			( 2 ) Comment ( eixos livres )
+	ORTSNumberBogies		( 0 )
 
 Comment ( *********************** Friction / Adhesion ************************* )
 	ORTSAdhesion (
@@ -24,20 +24,21 @@ Comment ( *********************** Friction / Adhesion ************************* 
 			)
 		)
 	)
- 	Comment ( ORTS Friction Calculator - 84;2;10.64;Friction )
-	ORTSDavis_A ( 1171)
-	ORTSDavis_B ( 10.79 )
-	ORTSDavis_C ( 1.28 )
+ 	Comment ( ORTS Friction Calculator - 84;6;10.79;Friction )
+	ORTSDavis_A ( 1291 )
+	ORTSDavis_B ( 11.89 )
+	ORTSDavis_C ( 1.29 )
 
-	ORTSStandstillFriction ( 6725.712 )
-	ORTSMergeSpeed ( 0.495545 )
+	ORTSStandstillFriction ( 7413.828412 )
+	ORTSMergeSpeed ( 0.501616 )
 	ORTSBearingType ( Friction )
 
-	ORTSTrailLocomotiveResistanceFactor ( 0.147 )
+Comment ( ************* Wind Resistance ************* )
+	ORTSWagonFrontalArea ( 10.79m^2 ) Comment ( * Estimate based on dimensions * )
 	ORTSDavisDragConstant ( 0.0024 )
-	ORTSWagonFrontalArea ( 10.64m^2 ) Comment ( * Estimate based on dimensions * )
+	ORTSTrailLocomotiveResistanceFactor ( 0.2083 ) Comment ( * 0.0005/0.0024 * )
+
 	ORTSWheelFlangeLength ( 19.1516mm )
 	ORTSMaximumWheelFlangeAngle ( 1.308996rad )
 
 	ORTSAntislip ( 0 )
-

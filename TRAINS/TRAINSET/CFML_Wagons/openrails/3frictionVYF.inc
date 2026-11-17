@@ -1,6 +1,6 @@
 
-	Size  ( 2.75m 3.75m 13.47m )
-	InertiaTensor ( Box(2.75m 3.75m 13.07m))
+	Size  ( 2.75m 3.75m 13.114m )
+	InertiaTensor ( Box(2.75m 3.75m 12.714m))
 	Mass ( 17t )
 
 Comment ( ***************** Curve Resistance & SuperElevation *****************)

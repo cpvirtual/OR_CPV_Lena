@@ -6,9 +6,9 @@ Comment( ****************** Coupler Information ******************* )
 	Coupling (
 		Type ( Chain )
  		Spring (
-			Stiffness ( 1e1N/m 1e6N/m )
+			Stiffness ( 1e4N/m 4.5e6N/m )
 			Damping ( 1e7N/m 1e7N/m)
-			Break ( 1500kN 1500kN )
+			Break ( 900kN 900kN )
 			r0 ( 0m 0.078m ) 
 		)
 		CouplingHasRigidConnection (0 )
