@@ -2,10 +2,10 @@ TSRE GenX Route Health Report
 =============================
 
 Route: Lena2
-Generated: 2026-11-12T17:28:09
+Generated: 2026-11-20T11:33:11
 World-file scope: complete route scan
-World files found: 32
-World files loaded: 32
+World files found: 34
+World files loaded: 34
 
 This report is diagnostic only. Creating it does not modify the route.
 Missing entries are those observed while the current route session loaded.
@@ -30,126 +30,154 @@ Track definition problems (0)
 -----------------------------
 (none recorded)
 
-Used scenery/object files (61)
+Used scenery/object files (34)
 ------------------------------
-alavanca1.s
 alavanca2.s
-alfarrobeira.s
 alfarrobeira2.s
-armazconc.s
-armazemvr4.s
+armazboutaca.s
 arvore1.s
-camiao1a.s
-camiao1b.s
-carrossa.s
-casam2.s
-casam4.s
-casam5.s
-casam6.s
-casamg3.s
-casasmartin1.s
-cfml_40kmh.s
+barrojeira.s
+bezerra.s
+bezerra_mina.s
+centralpm.s
+centralpm_desc.s
 cfml_buffer.s
+estbatalha.s
 estmartinganca.s
 estmartinlena.s
-eucalipto.s
-eucalipto2.s
-eucalipto3.s
+estpcalvaria.s
+fabrica_liz.s
+fabrica_maceira.s
 fabricaestrela.s
-garrafas2.s
-guindaste.s
-latoaria.s
-loureiro2.s
-murocp30m.s
-nora_eng.s
-oldcar2.s
-oldcar6.s
-oldcar7.s
-ovelhas.s
+fabricalizcasas.s
+futebolcfml.s
+moinho.s
+moinho2.s
+mosteirobatalha.s
 person03.s
-person04.s
 person05.s
 person06.s
 person07.s
-person11.s
-person12.s
-person13.s
-person15.s
-person17.s
-person18.s
-person20.s
-person22.s
 person24.s
-person25.s
-pipas.s
-pomar2.s
+placagirat.s
+pm_castle.s
+pontaocfml.s
+pontaocfml1.s
+ponte_boutaca.s
 ponte_marting.s
-postem.s
-tanque.s
-taxi.s
-veespil1.s
-veespil2.s
-woodboxs1.s
-woodboxs2.s
-woodboxs3.s
-woodboxs4.s
+tegao.s
 
-Used track shape files (45)
----------------------------
+Used track shape files (102)
+----------------------------
+a1t0_3mstrt.s
+a1t0_44mstrt.s
 a1t100mstrt.s
 a1t10mstrt.s
+a1t150mstrt.s
+a1t15mstrt.s
+a1t1_2mstrt.s
 a1t1mstrt.s
+a1t200mstrt.s
 a1t20mstrt.s
+a1t250mstrt.s
+a1t25mstrt.s
+a1t2_14mstrt.s
+a1t2_4mstrt.s
+a1t2_6mstrt.s
+a1t300r2d.s
 a1t30mstrt.s
+a1t35mstrt.s
+a1t3mstrt.s
+a1t45mstrt.s
+a1t500mstrt.s
 a1t50mstrt.s
-a1tendpnt10dlft.s
+a1t5mstrt.s
+a1t75mstrt.s
 a1tendpnt10drgt.s
+a1tpnt10d150rlftslipmnl.s
+a1tpnt10d150rrgtslipmnl.s
+a1tpnt6dblft.s
 a1tscissorpnt10dlftmnl.s
 a1tscissorpnt10drgtmnl.s
-dirtroad2l22deg.s
-dirtroad2l45deg.s
-dirtroad2lstrt100m.s
-dirtroad2lstrt10m.s
-dirtroad2lstrt50m.s
-jp2rd1000r10d.s
-jp2rd100mstrt.s
-jp2rd10mstrt.s
-jp2rd250r10d.s
-jp2rd250r5d.s
-jp2rd2l45deg.s
-jp2rd500r10d.s
-jp2rd500r5d.s
-jp2rd50mstrt.s
+a1tsglslip10d150r.s
+a2t500mstrt.s
+road2l20deg.s
+road2l22deg.s
+road2lstrt100m.s
+road2lstrt20m.s
+road2lstrt50m.s
+road2lstrt5m.s
+vm1t0_32mstrt.s
+vm1t0_3mstrt.s
+vm1t0_5mstrt.s
 vm1t1000r10d.s
+vm1t1000r1d.s
 vm1t1000r5d.s
 vm1t100mstrt.s
 vm1t10mstrt.s
+vm1t10mstrtc.s
+vm1t120r10d.s
 vm1t120r1d.s
+vm1t120r5d.s
+vm1t1500r10d.s
+vm1t1500r1d.s
+vm1t1500r5d.s
 vm1t150r10d.s
+vm1t150r1d.s
+vm1t150r5d.s
 vm1t18_9mstrt.s
 vm1t1_64mstrt.s
+vm1t1_98mstrt.s
+vm1t1mstrt.s
+vm1t200mstrt.s
 vm1t200r10d.s
+vm1t200r1d.s
+vm1t200r5d.s
 vm1t20mstrt.s
+vm1t250r10d.s
+vm1t250r1d.s
 vm1t250r5d.s
+vm1t2_24mstrt.s
+vm1t2mstrt.s
+vm1t2mstrtc.s
+vm1t300r10d.s
+vm1t300r1d.s
 vm1t30_6mstrt.s
+vm1t30_6mstrtc.s
 vm1t36r10d.s
+vm1t400r1d.s
+vm1t400r5d.s
+vm1t4_42mstrt.s
 vm1t500r10d.s
+vm1t500r1d.s
+vm1t500r5d.s
 vm1t50mstrt.s
 vm1t54r10d.s
+vm1t5mstrt.s
 vm1t72r10d.s
 vm1t72r1d.s
+vm1t750r10d.s
+vm1t750r1d.s
+vm1t750r5d.s
+vm1t7_66mstrt.s
+vm1t90r10d.s
+vm1t90r1d.s
+vm1t90r5d.s
+vm1tpnt150lft.s
 vm1tpnt150rgt.s
 vm1tpnt250lft.s
+vm1tpnt250rgt.s
 vm1tpnt90lft.s
+vm1tpnt90rgt.s
+vm2t100mstrt.s
+vm2t20mstrt.s
 
-StaticFlags and object types (8)
+StaticFlags and object types (6)
 --------------------------------
 0x0 | 00000000 | static
+0x10000 | 00010000 | collideobject
 0x10000 | 00010000 | static
-0x100000 | 00100000 | forest
-0x100000 | 00100000 | transfer
-0x2000 | 00002000 | static
-0x200100 | 00200100 | trackobj
+0x100000 | 00100000 | dyntrack
 0x200180 | 00200180 | trackobj
-0x40000 | 00040000 | static
+0x90000 | 00090000 | static
 
